@@ -24,22 +24,19 @@
 ## 📸 Screenshots
 ### Home Page
 
-![WhatsApp Image 2025-09-22 at 22 05 51_c7a5c2bb](https://github.com/user-attachments/assets/76bada49-1bf6-4c06-840b-55fecc92719f)
-
 ![WhatsApp Image 2025-09-22 at 22 05 51_02dfbe03](https://github.com/user-attachments/assets/5ca19cb7-0d7a-48da-9804-775f5f8fb3c3)
 
 ### Embed Process
-
-![WhatsApp Image 2025-09-22 at 22 05 52_f7bb67e4](https://github.com/user-attachments/assets/d7a04c4d-d4cf-49cc-b3cb-8293be0f9e75)
-
-### Extract Process
-
-![WhatsApp Image 2025-09-22 at 22 05 52_040a412d](https://github.com/user-attachments/assets/2dde1ffa-81a3-4b76-9ea7-2b6d499e8317)
 
 ![WhatsApp Image 2025-09-22 at 22 05 53_61a0f756](https://github.com/user-attachments/assets/b8482ef3-246a-411f-9d5d-715864832130)
 
 ![WhatsApp Image 2025-09-22 at 22 05 54_9b87d72e](https://github.com/user-attachments/assets/e81d97e1-99e5-46e6-809e-a81ee2834cb2)
 
+### Extract Process
+
+![WhatsApp Image 2025-09-22 at 22 05 52_040a412d](https://github.com/user-attachments/assets/2dde1ffa-81a3-4b76-9ea7-2b6d499e8317)
+
+![WhatsApp Image 2025-09-22 at 22 05 52_f7bb67e4](https://github.com/user-attachments/assets/d7a04c4d-d4cf-49cc-b3cb-8293be0f9e75)
 
 
 ---
@@ -64,5 +61,6 @@
    ```bash
    git clone https://github.com/Poojitha-Rangisetti/Steganography.git
    cd stegno-image-main
+
 
 
